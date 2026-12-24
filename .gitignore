@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Environments and IDE files
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Secrets and local configuration
+.env
+*.local.json
+
+# Model weights and large local data
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.dump
+lora_weight/
+checkpoints/
+
+# Generated outputs
+outputs/
+*.log

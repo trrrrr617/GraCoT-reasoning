@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the GraCoT manuscript."
+title: "GraCoT: Graph-Aware Chain-of-Thought for Product Recommendation Support"
+type: software
+authors:
+  - family-names: Tang
+    given-names: Rui
+  - family-names: Zhang
+    given-names: Kai
+  - family-names: Liu
+    given-names: Yixuan
+  - family-names: Tu
+    given-names: Zhiying
+  - family-names: Chu
+    given-names: Dianhui
+version: 0.1.0
+date-released: 2026-12-25
+repository-code: "https://github.com/trrrrr617/GraCoT-reasoning"
+license: MIT
