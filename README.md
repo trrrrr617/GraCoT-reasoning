@@ -61,13 +61,11 @@ These settings do **not** enable or disable LoRA, CoT, or KG retrieval. A compon
 
 ## Dataset
 
-Anonymous review repository:
-
-<https://anonymous.4open.science/r/GraCOT_data-325C/>
-
-Verified raw archive endpoint:
+Public dataset archive (verified with an unauthenticated HTTP request; the endpoint returns `application/zip`):
 
 <https://anonymous.4open.science/api/repo/GraCOT_data-325C/file/data.zip>
+
+The archive contains `Main.dump`, `BasedOnAIC.dump`, and `data.json`. The direct endpoint is provided so that access does not depend on the repository landing page's browser JavaScript or login state.
 
 After extracting `data.json`, validate its schema and count the two distinct units of analysis:
 
